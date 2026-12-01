@@ -8,8 +8,6 @@ I make indie games, build game art tools, and work on AI agents.
 
 <a href="https://daetz-coder.github.io/studio/"><img src="https://daetz-coder.github.io/studio/assets/daetz-studio.png" alt="DAETZ STUDIO goose logo" width="104" align="right"></a>
 
-**DAETZ STUDIO (大鹅同志工作室)** is our indie game studio. **墨弹连击** is a comic-style roguelite brick breaker. Bounce balls off walls to chain hits, then use upgrades to change how you play each run.
-
 [See the game on the studio website](https://daetz-coder.github.io/studio/#games)
 
 ## Game development tools
