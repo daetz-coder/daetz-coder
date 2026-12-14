@@ -2,15 +2,7 @@
 
 我做独立游戏，也开发游戏制作工具和 AI Agent 工具。
 
-[大鹅同志工作室](https://daetz-coder.github.io/studio/) · [个人主页](https://daetz-coder.github.io/) · [English](README.md)
-
-## DAETZ STUDIO · 大鹅同志工作室
-
-<a href="https://daetz-coder.github.io/studio/"><img src="https://daetz-coder.github.io/studio/assets/daetz-studio.png" alt="DAETZ STUDIO 白鹅标志" width="104" align="right"></a>
-
-**DAETZ STUDIO** 是我们的独立游戏工作室。《**墨弹连击**》是一款漫画风肉鸽打砖块游戏。借墙反弹打出连击，用每局拿到的增益试出不同打法。
-
-[在工作室官网查看游戏](https://daetz-coder.github.io/studio/#games)
+[个人主页](https://daetz-coder.github.io/) · [English](README.md)
 
 ## 游戏制作工具
 

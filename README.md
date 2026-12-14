@@ -2,13 +2,7 @@
 
 I make indie games, build game art tools, and work on AI agents.
 
-[DAETZ STUDIO](https://daetz-coder.github.io/studio/) · [Personal website](https://daetz-coder.github.io/) · [简体中文](README.zh.md)
-
-## DAETZ STUDIO
-
-<a href="https://daetz-coder.github.io/studio/"><img src="https://daetz-coder.github.io/studio/assets/daetz-studio.png" alt="DAETZ STUDIO goose logo" width="104" align="right"></a>
-
-[See the game on the studio website](https://daetz-coder.github.io/studio/#games)
+[Personal website](https://daetz-coder.github.io/) · [简体中文](README.zh.md)
 
 ## Game development tools
 
